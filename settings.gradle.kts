@@ -24,3 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "HackerNewsAlgolia"
 include(":app")
+include(":networking")
