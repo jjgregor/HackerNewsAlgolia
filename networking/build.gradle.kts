@@ -25,13 +25,16 @@ android {
 dependencies {
     // Networking & Serialization
     implementation(libs.retrofit)
-    implementation(libs.retrofit.converter.moshi)
     implementation(libs.moshi)
+    implementation(libs.retrofit.converter.moshi)
     ksp(libs.moshi.kotlin.codegen)
+    implementation(libs.okhttp.logging.interceptor)
 
     // Dependency Injection
     implementation(libs.hilt.android)
     ksp(libs.hilt.android.compiler)
     implementation(libs.androidx.hilt.navigation.compose)
 
+    // Testing
+    testImplementation(libs.junit)
 }

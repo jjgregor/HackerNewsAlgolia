@@ -1,0 +1,22 @@
+{
+  "hits": [
+    {
+      "objectID": "42000001",
+      "title": "Show HN: Hacker News Algolia Client in Jetpack Compose",
+      "author": "pg",
+      "points": 342,
+      "num_comments": 128,
+      "created_at_i": 1733990400
+    },
+    {
+      "objectID": "42000002",
+      "title": "Why Moshi Codegen Beats Reflection on Android",
+      "author": "jessewilson",
+      "points": 215,
+      "num_comments": 64,
+      "created_at_i": 1733986800
+    }
+  ],
+  "page": 0,
+  "nbPages": 15
+}

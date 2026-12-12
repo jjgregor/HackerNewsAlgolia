@@ -1,0 +1,32 @@
+{
+  "id": 42000001,
+  "parent_id": null,
+  "story_id": 42000001,
+  "author": "pg",
+  "title": "Show HN: Hacker News Algolia Client in Jetpack Compose",
+  "text": "Built an offline-friendly Android client using Hilt, Retrofit, and Moshi.",
+  "created_at_i": 1733990400,
+  "children": [
+    {
+      "id": 42000010,
+      "parent_id": 42000001,
+      "story_id": 42000001,
+      "author": "commenter1",
+      "title": null,
+      "text": "Clean multi-module structure!",
+      "created_at_i": 1733991000,
+      "children": [
+        {
+          "id": 42000011,
+          "parent_id": 42000010,
+          "story_id": 42000001,
+          "author": "pg",
+          "title": null,
+          "text": "Thanks!",
+          "created_at_i": 1733991300,
+          "children": []
+        }
+      ]
+    }
+  ]
+}
