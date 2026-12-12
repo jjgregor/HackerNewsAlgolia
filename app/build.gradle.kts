@@ -8,7 +8,9 @@ plugins {
 android {
     namespace = "com.hackernewsalgolia"
     compileSdk {
-        version = release(37.2.toInt())
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
 
     defaultConfig {
